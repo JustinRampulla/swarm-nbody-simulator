@@ -1,0 +1,10 @@
+backend   serial
+n         256
+seed      2026
+dt        0.001
+step      500
+kinetic   0.430898
+potential -0.885850
+total     -0.454953
+com       0.060941 0.051685 0.001883
+checksum  43.5103
