@@ -6,7 +6,7 @@
 **Starter code:** © 2026 Jeff Hurley · Georgia Institute of Technology. All rights reserved.  
 Provided solely for students enrolled in ECE 4122/6122. Redistribution prohibited.
 
-**Demonstration video:** [Add video link]
+**Demonstration video:** (https://youtu.be/AISnS9NkJbA)
 
 ---
 
